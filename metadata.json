@@ -1,0 +1,6 @@
+{
+  "name": "Instant Healthcare Service Finder",
+  "description": "An interactive citizen dashboard for finding medicines, comparing prices, tracking hospital resources in real-time, and communicating with healthcare providers.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
